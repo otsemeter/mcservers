@@ -1,0 +1,106 @@
+[21:20:57] [ServerMain/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[21:20:59] [Worker-Main-8/INFO]: Loaded 1866 advancements
+[21:21:00] [Server thread/INFO]: Starting minecraft server version 26.3
+[21:21:00] [Server thread/INFO]: Loading properties
+[21:21:00] [Server thread/INFO]: Default game type: SURVIVAL
+[21:21:00] [Server thread/INFO]: Generating keypair
+[21:21:00] [Server thread/INFO]: Starting Minecraft server on *:25565
+[21:21:00] [Server thread/INFO]: Preparing level "world"
+[21:21:01] [Server thread/INFO]: Loading 0 persistent chunks...
+[21:21:01] [Server thread/INFO]: Preparing spawn area: 100%
+[21:21:01] [Server thread/INFO]: Time elapsed: 596 ms
+[21:21:01] [Server thread/INFO]: Done (1.073s)! For help, type "help"
+[21:21:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[21:21:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[21:21:01] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[21:21:11] [User Authenticator #1/INFO]: UUID of player otsemeter is 9d2ff49a-a6ed-4e25-9414-386842461d7e
+[21:21:13] [Server thread/INFO]: otsemeter[/192.168.1.162:53881] logged in with entity id 90 at (-396.79893058047077, 73.0, -479.88432856035496)
+[21:21:13] [Server thread/INFO]: System chat: otsemeter joined the game
+[21:24:04] [Server thread/INFO]: System chat: [otsemeter: Gave 1000 experience points to otsemeter]
+[21:24:08] [Server thread/INFO]: System chat: [otsemeter: Gave 10000 experience points to otsemeter]
+[21:24:23] [Server thread/INFO]: otsemeter lost connection: Disconnected
+[21:24:23] [Server thread/INFO]: System chat: otsemeter left the game
+[21:25:09] [User Authenticator #2/INFO]: UUID of player otsemeter is 9d2ff49a-a6ed-4e25-9414-386842461d7e
+[21:25:10] [Server thread/INFO]: otsemeter[/192.168.1.162:53914] logged in with entity id 696 at (-393.24877104640115, 65.0, -475.9354936738203)
+[21:25:10] [Server thread/INFO]: System chat: otsemeter joined the game
+[21:26:22] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:27:50] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:28:47] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:29:07] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:29:17] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:29:48] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:30:34] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:30:55] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:31:43] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:31:54] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:32:11] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:32:21] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:32:32] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:32:42] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:33:03] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:33:14] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:33:23] [Server thread/INFO]: System chat: otsemeter was slain by Piglin Brute
+[21:34:01] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:34:40] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:35:17] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:35:44] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:36:02] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:36:27] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:36:46] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:37:24] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:37:45] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:37:57] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:38:25] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:39:21] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:39:40] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:39:53] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:40:23] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:40:33] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:41:43] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:42:43] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:43:22] [Server thread/INFO]: System chat: otsemeter has made the advancement [War Pigs]
+[21:44:48] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:46:21] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:46:33] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:46:51] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:47:55] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:48:07] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:49:49] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:50:34] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:50:44] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:50:56] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:51:07] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:51:17] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:51:30] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:51:44] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:51:57] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:52:54] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:53:13] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:53:38] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:54:05] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:54:28] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:54:49] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:55:37] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:57:11] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:58:15] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[21:59:49] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[22:00:19] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Spectator Mode]
+[22:01:15] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Creative Mode]
+[22:01:47] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Survival Mode]
+[22:02:24] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Spectator Mode]
+[22:04:47] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Creative Mode]
+[22:04:49] [Server thread/INFO]: Player otsemeter standing on air - force-sending blocks below
+[22:04:58] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Spectator Mode]
+[22:06:47] [Server thread/INFO]: System chat: [otsemeter: Teleported otsemeter to 212.019272, 0.000000, 0.500000]
+[22:07:05] [Server thread/INFO]: System chat: [otsemeter: Teleported otsemeter to 0.500000, 0.000000, 0.500000]
+[22:07:52] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Creative Mode]
+[22:07:59] [Server thread/INFO]: System chat: [otsemeter: Set own game mode to Survival Mode]
+[22:08:12] [Server thread/INFO]: otsemeter lost connection: Disconnected
+[22:08:12] [Server thread/INFO]: System chat: otsemeter left the game
+[22:08:22] [Server thread/INFO]: System chat: Stopping the server
+[22:08:22] [Server thread/INFO]: Stopping server
+[22:08:22] [Server thread/INFO]: Saving players
+[22:08:22] [Server thread/INFO]: Saving worlds
+[22:08:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[22:08:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[22:08:22] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
