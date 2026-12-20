@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "playerUUID": "50f0c2d4-1db0-4df0-bcaf-155729925c76",
+  "playerNickname": "1SadM",
+  "timestamp": 1766442254,
+  "completed": 0,
+  "survived": 0,
+  "failed": 1,
+  "vaultLevel": 11,
+  "levelPercent": 0.0,
+  "vanillaAttributes": {
+    "minecraft:generic.max_health": 23.0,
+    "minecraft:generic.knockback_resistance": 0.0,
+    "minecraft:generic.movement_speed": 0.10000000149011612,
+    "minecraft:generic.attack_damage": 9.0,
+    "minecraft:generic.attack_knockback": 0.0,
+    "minecraft:generic.attack_speed": 1.67,
+    "minecraft:generic.armor": 15.0,
+    "minecraft:generic.armor_toughness": 0.0,
+    "minecraft:generic.luck": 0.0,
+    "botania:pixie_spawn_chance": 0.0,
+    "forge:swim_speed": 1.0,
+    "forge:nametag_distance": 64.0,
+    "forge:entity_gravity": 0.08,
+    "forge:reach_distance": 4.5,
+    "forge:attack_range": 3.12,
+    "forge:step_height_addition": 0.0,
+    "the_vault:generic.crit_chance": 0.0,
+    "the_vault:generic.crit_multiplier": 0.0,
+    "the_vault:generic.tp_chance": 0.0,
+    "the_vault:generic.indirect_tp_chance": 0.0,
+    "the_vault:generic.tp_range": 32.0,
+    "the_vault:generic.durability_wear_reduction_cap": 0.0,
+    "the_vault:generic.potion_resistance": 0.0,
+    "the_vault:generic.size_scale": 1.0,
+    "the_vault:generic.break_armor_chance": 0.0,
+    "the_vault:generic.mana_max": 100.0,
+    "the_vault:generic.mana_regen": 1.4400000050663948,
+    "the_vault:generic.reach": 0.0,
+    "the_vault:generic.crossbow_charge_time": 0.0,
+    "the_vault:generic.bow_charge_time": 20.0,
+    "the_vault:generic.thorns_chance": 0.0,
+    "the_vault:generic.thorns_damage": 0.0,
+    "the_vault:generic.mana_shield": 0.0
+  },
+  "gearAttributes": {
+    "the_vault:ability_power": 19.5,
+    "the_vault:healing_effectiveness": 0.0,
+    "the_vault:cooldown_reduction": 0.0,
+    "the_vault:resistance": 0.5,
+    "the_vault:block": 0.0,
+    "the_vault:critical_hit_mitigation": 0.0,
+    "the_vault:durability_wear_reduction": 0.0,
+    "the_vault:thorns_damage_flat": 0.0,
+    "the_vault:on_hit_chain": 0,
+    "the_vault:on_hit_stun": 0.0,
+    "the_vault:shocking_hit_chance": 0.0,
+    "the_vault:sweeping_hit_chance": 0.0,
+    "the_vault:item_quantity": 0.0,
+    "the_vault:item_rarity": 0.0,
+    "the_vault:trap_disarming": 0.0,
+    "the_vault:copiously": 0.0,
+    "the_vault:mining_speed": 0.0,
+    "the_vault:mining_speed_percent": 0.0,
+    "the_vault:soul_chance": 0.19,
+    "the_vault:lucky_hit_chance": 0.0,
+    "the_vault:damage_increase": 0.05,
+    "the_vault:damage_illagers": 0.0,
+    "the_vault:damage_spiders": 0.0,
+    "the_vault:damage_undead": 0.0,
+    "the_vault:damage_nether": 0.0
+  },
+  "summaryAttributes": {
+    "dps": 15.781499283313751,
+    "defense": 0.12328767776489258
+  },
+  "reputation": {
+    "Velara": 0,
+    "Tenos": 0,
+    "Wendarr": 0,
+    "Idona": 0
+  },
+  "equipment": {
+    "MAINHAND": {
+      "itemKey": "the_vault:sword",
+      "count": 1,
+      "nbt": "{clientCache:{color:[B;],colors:[I;12369084],gearName:[B;],jcolors:[I;823502,8706047],model:\"the_vault:gear/sword/sword_0\",rarity:0,rollType:\"Scrappy+\",state:2},vaultGearData:[L;-4649215685002219569L,4527820613497012022L,2398589014039857275L,1245127937339252741L,5793106916787126344L,-7564070352650422143L,2398518645295678135L,1245127937339252741L,2398662703078129736L,1245127937339252741L,-2932264392031147960L,113250595L,-7691280625788706486L,-2138057446717816755L,82546408044101660L,515L,4833775685013162432L,8130150157026197L,144960872564216052L,5269211564023480320L,-8028437003154488031L,1427372578900L,5914512739341959168L,-8767038065839417856L,1152921504955326609L,6918973001014706176L,4757249557879002373L,604354389186L,-2305843009213693952L,1668394848051663912L,-7838630296981957082L,-8851114602516182462L,6998878124716862048L,207378L,2040130631200145408L,1729382256910270464L,184828660543389708L,-9033516294769835344L,-5165056851927760543L,105558785623326L,-6825345972768342016L,-5642805574275778128L,1484976432965233077L,299863420974792786L,3461874023234011475L,4277569L,8358680908500303872L,-1922820156447176622L,2630110121967293812L,-4427015961144180716L,15989L,6009336139898355712L,5217260092468323703L,-6869114626579794839L,-5865935602522609566L,181428218552811682L,10972930184L,206158430208L,-8779192703683226912L,-9070243576263605462L,669734L,2101248L,-5568225257522724864L,-5718949539516630496L,23103611335848118L,95424592657600598L,5549631057018819588L,5232L,-7493989779919241216L,5283902483922440724L,5132222311150144772L,67575984699633L,7894810146780479488L,7306916042843120751L,4138367588917736772L,-5573096096650976215L,11505951240620153L,489132290722L,847723465015296L,-6869114626581463040L,24876075308984418L,4427218578098253865L,133682954L,3210479058487869440L,1092841356401741448L,6058889699318475950L,1518843376927397132L,89945291098892L,562949953421312L]}",
+      "gearData": "{\"id\":\"6bf7aaaf-7934-4afc-b3ed-60cdbca2e3f3\",\"attributes\":[{\"name\":\"the_vault:gear_roll_type\",\"value\":\"Scrappy+\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_model\",\"value\":\"the_vault:gear/sword/sword_0\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:max_crafting_potential\",\"value\":32,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:crafting_potential\",\"value\":32,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:prefixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:suffixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:durability\",\"value\":2251,\"display\":{\"color\":14668030,\"elements\":[\"\",\"2251\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"level\":2,\"rarity\":\"SCRAPPY\",\"state\":\"IDENTIFIED\",\"maxRepairs\":3,\"usedRepairs\":0,\"implicits\":[{\"name\":\"the_vault:attack_speed\",\"value\":-2.33,\"display\":{\"color\":16767592,\"elements\":[\"\",\"1.67\",\" Attack Speed\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:sweeping_hit_damage\",\"value\":0.24000001,\"display\":{\"color\":14727777,\"elements\":[\"\",\"24%\",\" of Attack Damage dealt as Sweeping Hit\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:attack_damage\",\"value\":8.0,\"display\":{\"color\":13116966,\"elements\":[\"\",\"8\",\" Attack Damage\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"prefixes\":[{\"name\":\"the_vault:damage_dungeon\",\"value\":0.060000002,\"display\":{\"color\":823502,\"elements\":[\"+\",\"6%\",\" Dungeon Damage\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"suffixes\":[{\"name\":\"the_vault:attack_range\",\"value\":0.12000000000000001,\"display\":{\"color\":8706047,\"elements\":[\"+\",\"0.12\",\" Attack Range\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}]}"
+    },
+    "OFFHAND": {
+      "itemKey": "the_vault:wand",
+      "count": 1,
+      "nbt": "{clientCache:{color:[B;],colors:[I;12369084],gearName:[B;],jcolors:[I;4718847],model:\"the_vault:gear/wand/wooden\",rarity:0,rollType:\"Scrappy\",state:2},vaultGearData:[L;3514438093543581167L,-2205705327987143900L,2398465868737546395L,344970961818574853L,-1729382256821940432L,-3845640312894353244L,-6915813264439637853L,-3522270211107411918L,-2244236519103216950L,242849579322072L,-6869114626581200896L,2202270122665748578L,-4132318559325388410L,1043154911972L,7106869330744780800L,-6764855202363673944L,7106869330744783968L,-8718198082247265624L,7740099899200L,3029444849659281408L,3470311597830515334L,-8715976111013903192L,149291594L,774630416966483968L,-4276114893416266198L,165092816088203321L,2278L,-8779192703683227072L,187088578661654826L,2594073385365405696L,8261961958631187497L,10491550436522L,4797037290591363072L,5370870786335358986L,17148706134721546L,0L,-6301469999042019328L,3354387381817716302L,888358666343097967L,370777312540559957L,27181498946L,515396075520L,6304L,5291729562161909760L,-9109300913723407071L,1545807802332164240L,69893881874L,2005054011249524736L,741083058770546777L,-9073440326367379415L,134348969L,206963736576L,-8779192703683226976L,-7203224478079801558L,2139237310625L,8821540119321247744L,811240997772761891L,6918973002544257907L,-3242517181455198971L,22744516872122707L,144115188075855872L,2L]}",
+      "gearData": "{\"id\":\"430c5cad-366c-425e-be16-3c2b0c623cb2\",\"attributes\":[{\"name\":\"the_vault:is_loot\",\"value\":true,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_roll_type_pool\",\"value\":\"gear_completion\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_roll_type\",\"value\":\"Scrappy\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_model\",\"value\":\"the_vault:gear/wand/wooden\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:max_crafting_potential\",\"value\":71,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:crafting_potential\",\"value\":71,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:prefixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:suffixes\",\"value\":0,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:durability\",\"value\":487,\"display\":{\"color\":14668030,\"elements\":[\"\",\"487\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"level\":7,\"rarity\":\"SCRAPPY\",\"state\":\"IDENTIFIED\",\"maxRepairs\":1,\"usedRepairs\":0,\"implicits\":[{\"name\":\"the_vault:ability_power\",\"value\":9.5,\"display\":{\"color\":16711883,\"elements\":[\"\",\"9.5\",\" Ability Power\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"prefixes\":[{\"name\":\"the_vault:soul_chance\",\"value\":0.19,\"display\":{\"color\":4718847,\"elements\":[\"+\",\"19%\",\" Soul Quantity\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"suffixes\":[]}"
+    },
+    "FEET": {
+      "itemKey": "the_vault:boots",
+      "count": 1,
+      "nbt": "{Damage:155,Enchantments:[{id:\"minecraft:feather_falling\",lvl:4s},{id:\"minecraft:depth_strider\",lvl:3s}],clientCache:{color:[B;],colors:[I;12369084],gearName:[B;],jcolors:[I;2293541,65535],model:\"the_vault:gear/armor/rusty_scavenger/boots\",rarity:0,rollType:\"Scrappy\",state:2},vaultGearData:[L;5012217237665531775L,4694552371480238938L,2398676974970079368L,1245127937339252741L,5793106916787126344L,-5059303675620540415L,3247821189L,5820129939680678496L,219617689784832485L,-8806352229724055216L,5764607523066069441L,-1922820156447176622L,-6286668576852933551L,-1922820156447176622L,-6835394099859553199L,6161220265453892946L,1391880302110000952L,-9217596130475376640L,866381311182132245L,4886406091921973330L,17368924622357L,1478630933614559232L,6940625734173201792L,1014791851681745232L,265028757L,1549260833891024896L,6351308380427324500L,1329L,-4233005412219992064L,5986834517243258192L,1073741824L,6128365644264277285L,6435805534511994130L,203L,6690185909616246784L,6564656818258006297L,3098521667846954266L,-8646724908393817944L,3562733429852746L,4503599627370496L,4047503360L,207232172032L,-8779192703683227168L,2355683197738L,0L,4010089028822058496L,1483013826251661490L,299863420974792786L,80209890246995L,422212465065984L,5788814723564109824L,1824119516084917297L,72057598892260608L,1L,-5062879867091744204L,-6589415251291025963L,2398907367798342288L,2149583512L,3311419785216L,7106869330744778752L,73143329297064L,32896L,-3850356822991306752L,-4405432365289514814L,5820129939680678482L,-8859701616709667995L,0L,5211315679751308806L,4040684688262649857L,-8116567480403156991L,248L,-5078594104729391104L,-6573644028832298619L,-1816461883420441968L,-8202673392086253535L,450L,1024L]}",
+      "gearData": "{\"id\":\"a458ef90-5942-4c77-8412-66682518c1b5\",\"attributes\":[{\"name\":\"the_vault:gear_roll_type_pool\",\"value\":\"ornate0\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_roll_type\",\"value\":\"Scrappy\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_model\",\"value\":\"the_vault:gear/armor/rusty_scavenger/boots\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:max_crafting_potential\",\"value\":63,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:crafting_potential\",\"value\":63,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:prefixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:suffixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:durability\",\"value\":813,\"display\":{\"color\":14668030,\"elements\":[\"\",\"813\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"level\":0,\"rarity\":\"SCRAPPY\",\"state\":\"IDENTIFIED\",\"maxRepairs\":7,\"usedRepairs\":0,\"implicits\":[{\"name\":\"the_vault:armor\",\"value\":4,\"display\":{\"color\":4766456,\"elements\":[\"\",\"4\",\" Armor\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:ability_power\",\"value\":3.0,\"display\":{\"color\":16711883,\"elements\":[\"\",\"3\",\" Ability Power\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"prefixes\":[{\"name\":\"the_vault:health\",\"value\":3.0,\"display\":{\"color\":2293541,\"elements\":[\"+\",\"3\",\" Health\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"suffixes\":[{\"name\":\"the_vault:mana_regen\",\"value\":0.16,\"display\":{\"color\":65535,\"elements\":[\"+\",\"16%\",\" Mana Regen\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}]}"
+    },
+    "LEGS": {
+      "itemKey": "minecraft:iron_leggings",
+      "count": 1,
+      "nbt": "{Damage:37}",
+      "gearData": "{\"id\":\"d701b042-7e0a-4b1b-a3a0-4b35132bdac4\",\"attributes\":[]}"
+    },
+    "CHEST": {
+      "itemKey": "the_vault:chestplate",
+      "count": 1,
+      "nbt": "{clientCache:{color:[B;],colors:[I;12369084],gearName:[B;],jcolors:[I;4766456,14668030],model:\"the_vault:gear/armor/rusty_raider/chestplate\",rarity:0,rollType:\"Scrappy+\",state:2},vaultGearData:[L;-3022440264136108289L,6835321919796497839L,2398518645295679627L,1478189218055675909L,3681787536847492120L,-9223372036773624299L,-7691280625788706487L,4615117544830275911L,438861498715033701L,4611686018472974087L,-7691280625788706487L,-4394087224488488633L,-7691280625788706486L,-8894832325728661177L,4910072035428062538L,343421789613039905L,2398729751528210772L,-9201534348300034043L,8130150157026049L,845684488360180L,5314247560297185280L,-8965185725647551199L,5833287541407881236L,12904121221L,369657046208872448L,1753185125703943520L,21779977L,6197043335564099584L,6958490599856288080L,17592186049733L,1514722424829591552L,2648752120714794307L,2131540L,1452657170431606784L,-7627383461220296906L,739315155812652742L,3053586965043219136L,3031592293578744320L,3L,13537736917084L,3395291906572288L,-9029714432619970560L,38595513511747978L,0L,-6003742332812263424L,-8273801719080776215L,6058889699318378286L,-3134223501657221876L,4668L,-8852458386294284288L,4757583567802171412L,5212300017642251458L,1083179008L,8313999560460468224L,8021037884548006501L,-6869114626582025105L,2308097721154840674L,-4611686018427387904L,2957254720403538112L,-1827321624107930880L,657L,-2406311983713353728L,5930929405099803336L,-908230941710220984L,5013118140432L,6781787720122368L,387315208474853376L,-4448987824266067179L,545674276L,-2823756966361300992L,-7627383461220301068L,739315018373699270L,38169728797772480L,912059758042303112L,1152921504606846976L]}",
+      "gearData": "{\"id\":\"fd60e229-7e55-456f-b5ed-bf1122ae94da\",\"attributes\":[{\"name\":\"the_vault:crafted_by\",\"value\":\"1SadM\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_roll_type\",\"value\":\"Scrappy+\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_model\",\"value\":\"the_vault:gear/armor/rusty_raider/chestplate\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:max_crafting_potential\",\"value\":0,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:crafting_potential\",\"value\":0,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:prefixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:suffixes\",\"value\":1,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:durability\",\"value\":520,\"display\":{\"color\":14668030,\"elements\":[\"\",\"520\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"level\":11,\"rarity\":\"SCRAPPY\",\"state\":\"IDENTIFIED\",\"maxRepairs\":1,\"usedRepairs\":0,\"implicits\":[{\"name\":\"the_vault:armor\",\"value\":4,\"display\":{\"color\":4766456,\"elements\":[\"\",\"4\",\" Armor\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:ability_power\",\"value\":4.5,\"display\":{\"color\":16711883,\"elements\":[\"\",\"4.5\",\" Ability Power\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"prefixes\":[{\"name\":\"the_vault:armor\",\"value\":1,\"display\":{\"color\":4766456,\"elements\":[\"+\",\"1\",\" Armor\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"suffixes\":[{\"name\":\"the_vault:durability\",\"value\":520,\"display\":{\"color\":14668030,\"elements\":[\"+\",\"520\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}]}"
+    },
+    "HEAD": {
+      "itemKey": "the_vault:helmet",
+      "count": 1,
+      "nbt": "{Enchantments:[{id:\"minecraft:respiration\",lvl:3s}],clientCache:{color:[B;],colors:[I;16771072],gearName:[B;],jcolors:[I;9561049,16739072,65535,14668030],model:\"the_vault:gear/armor/fox/helmet\",rarity:2,rollType:\"Rare\",state:2},vaultGearData:[L;4322963122466104847L,-5073386129325703860L,2398676974970079370L,1245127937339252741L,5793106916787126344L,-5059303675620540415L,3247821189L,5820129939680678496L,219617689784832485L,-7653439538591426224L,92414295911956481L,1298252637934010712L,92414488132992208L,1298252637934010712L,-6808379816261367782L,21562179912L,4833775685013162496L,6059615851525459349L,2685136385580473570L,434945L,1514722424829624320L,2081318440198706499L,-6701033798620875776L,2305843009213693958L,-7691280625788706487L,646882356909200L,1482247227358314496L,6141032137674326098L,157930262918L,369657183647825936L,370777952194200928L,52460142248514L,0L,2833967405906274528L,4005748006960113175L,3064182822132138643L,2378624777690177669L,53088865L,5764607524040867840L,61L,-8024156694672045040L,7656342161692209154L,35102L,2905243972119035904L,-5888407524764504468L,1549260833902448109L,-9151221254738080684L,1195220L,2720174174938071040L,456284492525474949L,6183231209328656962L,275414777928L,7008319001281429504L,5797106262529434995L,-6052657402591023249L,577206256933560992L,32L,742953201027825984L,877263050307731497L,579317599195109539L,5110972463261612L,-4122239710726717440L,-3251915088188357916L,-3828953744580747546L,-3247529738070989626L,-2534722671572496152L,-2849396698077935926L,-2390592528352875318L,-1961657537894079268L,-1234310763537445694L,-2534722680127042852L,-4290548578836494646L,-1808535150731144488L,-4403175961071002848L,-3832883331767932724L,-4400932957550207260L,-3834013794465949462L,-4400932957550206264L,-2822964465624360726L,-4698713561377486120L,-2394097608480341268L,-2531354042887904028L,-1530400619161917058L,-4691410735511836456L,-1663300702297331518L,-1673427230563607350L,-2539246431874792770L,-3975870412560217402L,-3980403217824031550L,-1807976676067587394L,2076348252L,-3972567242373070848L,-1404304193282585462L,8848103069385806558L,7300551880407599186L,90288701048885491L,1421532239033729L,27021597764222976L,1549260833920385024L,368190439738903636L,-3688075341776865136L,251084L,6135669559762354176L,6212405723657574198L,-8779192703683226698L,-8211855939548505302L,47712389065099266L,1441151880758558720L,184828591823912972L,175683037202907824L,-1026100115048355264L,1L,825014612011936864L,2398601603314297491L,4885725286114877445L,-8855109858502882048L,3L,369657183647825944L,370777952194200928L,38510088471106L,0L,1668394847778953424L,-7847637496236698074L,-7265847533681767870L,5297504241429512327L,3240L,4096L]}",
+      "gearData": "{\"id\":\"c3bfe400-e4bb-4a60-ab99-7b6320125bd4\",\"attributes\":[{\"name\":\"the_vault:gear_roll_type_pool\",\"value\":\"ornate0\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_roll_type\",\"value\":\"Rare\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:gear_model\",\"value\":\"the_vault:gear/armor/fox/helmet\",\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:max_crafting_potential\",\"value\":106,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:crafting_potential\",\"value\":106,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:prefixes\",\"value\":2,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:suffixes\",\"value\":2,\"display\":{\"color\":0,\"elements\":[]}},{\"name\":\"the_vault:durability\",\"value\":763,\"display\":{\"color\":14668030,\"elements\":[\"\",\"763\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"level\":7,\"rarity\":\"RARE\",\"state\":\"IDENTIFIED\",\"maxRepairs\":7,\"usedRepairs\":0,\"implicits\":[{\"name\":\"the_vault:armor\",\"value\":4,\"display\":{\"color\":4766456,\"elements\":[\"\",\"4\",\" Armor\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:ability_power\",\"value\":2.5,\"display\":{\"color\":16711883,\"elements\":[\"\",\"2.5\",\" Ability Power\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"prefixes\":[{\"name\":\"the_vault:effect_list_avoidance\",\"value\":{\"effects\":[\"minecraft:poison\",\"minecraft:wither\",\"minecraft:levitation\",\"minecraft:slowness\",\"minecraft:blindness\",\"minecraft:hunger\",\"the_vault:bleed\",\"the_vault:chilled\",\"the_vault:corruption\"],\"name\":\"the_vault.gear_attribute.effect_avoidance.avoidance.bad_effects\",\"chance\":0.11},\"display\":{\"color\":9561049,\"elements\":[\"+\",\"11%\",\" \",\"the_vault.gear_attribute.effect_avoidance.avoidance.bad_effects\",\" Avoidance\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:damage_increase\",\"value\":0.05,\"display\":{\"color\":16739072,\"elements\":[\"+\",\"5%\",\" \",\"Increased\",\" \",\"Attack Damage\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}],\"suffixes\":[{\"name\":\"the_vault:mana_regen\",\"value\":0.18,\"display\":{\"color\":65535,\"elements\":[\"+\",\"18%\",\" Mana Regen\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]},{\"name\":\"the_vault:durability\",\"value\":560,\"display\":{\"color\":14668030,\"elements\":[\"+\",\"560\",\" Durability\"]},\"legendary\":false,\"category\":\"NONE\",\"categories\":[]}]}"
+    }
+  },
+  "abilities": {
+    "Heal_Group": 1,
+    "Dash_Base": 1,
+    "Fireball_Volley": 4,
+    "Arcane_Base": 5,
+    "Chain_Lightning_Base": 2
+  },
+  "talents": {
+    "Sorcery": 1
+  },
+  "expertises": {
+    "Fortunate": 1
+  },
+  "prestige": {},
+  "researches": [],
+  "skillTemplates": []
+}
